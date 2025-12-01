@@ -1,83 +1,231 @@
 body, html {
   font-size: 0.9rem;
-  background: #f2f3f7
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background-attachment: fixed;
 }
+
 body, .form-control {
   font-size: 0.9rem
 }
+
 body,
 html,
 #root,
 .App {
   min-height: 100vh
 }
+
+/* Hero Section Styling */
+.hero-section {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 60vh;
+}
+
+.min-vh-50 {
+  min-height: 50vh;
+}
+
+.bg-gradient {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.hero-image-placeholder {
+  background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+  border: 2px solid #e9ecef;
+  transition: transform 0.3s ease;
+}
+
+.hero-image-placeholder:hover {
+  transform: translateY(-5px);
+}
+
+/* Button Styling */
 .btn {
   font-size: 0.9rem;
   font-weight: 500;
-  padding: 0.66rem;
-  border-radius: 0.5rem;
-  box-shadow: 0 .1rem .1rem rgba(0,0,0,.05)!important
+  padding: 0.66rem 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 .2rem .4rem rgba(0,0,0,.1)!important;
+  transition: all 0.3s ease;
 }
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 .4rem .8rem rgba(0,0,0,.15)!important;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #5a6fd8 0%, #654d91 100%);
+}
+
 .App-link {
   color: #61dafb;
 }
 
 .btn-light {
-  border-color: #dedede
+  border-color: #dedede;
+  background: #ffffff;
 }
 
 .btn-light:hover {
   border-color: #dedede;
-  background-color: #f3f3f3
+  background-color: #f3f3f3;
+  transform: translateY(-1px);
 }
 
 .shadow {
-  box-shadow: 0 .1rem .1rem rgba(0,0,0,.05)!important
+  box-shadow: 0 .2rem .4rem rgba(0,0,0,.1)!important
 }
 
+.shadow-sm {
+  box-shadow: 0 .1rem .3rem rgba(0,0,0,.08)!important
+}
+
+/* Card and Modal Styling */
 .modal-content,
 .card {
   overflow: hidden;
-  border-radius: 0.756rem
+  border-radius: 1rem;
+  border: none;
+  box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1)!important;
+}
+
+.card {
+  background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 .8rem 2rem rgba(0,0,0,.15)!important;
 }
 
 hr {
   opacity: 0.1
 }
 
+/* Table Styling */
 .table th {
   border-top: 1px solid #0000001a;
   border-bottom: 1px solid #0000001a;
-  border-bottom-color: #0000001a!important
+  border-bottom-color: #0000001a!important;
+  background: linear-gradient(145deg, #f8f9fa 0%, #e9ecef 100%);
+  font-weight: 600;
 }
+
 .table td {
    text-align: left;
 }
+
 .table tr th:first-child,
 .table tr td:first-child {
   padding-left: 0
 }
+
 .table tr th:last-child,
 .table tr td:last-child {
   padding-right: 0
 }
 
+/* Form Control Styling */
 .form-control {
-  background: #f5f7f9;
+  background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
   font-weight: 400;
-  padding: .5rem .75rem;
-  border: none
+  padding: .75rem 1rem;
+  border: 2px solid transparent;
+  border-radius: 0.75rem;
+  transition: all 0.3s ease;
 }
+
 .form-control:hover {
-  background: #f5f7f9;
+  background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+  border-color: #dee2e6;
 }
+
 .form-control::placeholder,
 .form-control::-ms-input-placeholder,
 .form-control:-ms-input-placeholder {
   color: #9fa8b0
 }
+
 .form-control:focus {
-  background: #f5f7f9;
+  background: #ffffff;
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.15);
+}
+
+.form-select {
+  background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+  border: 2px solid transparent;
+  border-radius: 0.75rem;
+  padding: .75rem 1rem;
+}
+
+.form-select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.15);
+}
+
+/* Invoice Form Section */
+#invoice-form-section {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+/* Navigation Styling */
+.navbar-brand {
+  font-size: 1.5rem !important;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  transition: color 0.3s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: #adb5bd !important;
+}
+
+/* Footer Styling */
+footer {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%) !important;
+}
+
+footer a {
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #ffffff !important;
+}
+
+/* Bootstrap Icons */
+.bi {
+  vertical-align: -0.125em;
+}
+
+/* Animation for smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: auto;
+    padding: 3rem 0;
+  }
+  
+  .display-4 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-image-placeholder {
+    margin-top: 2rem;
+  }
 }
 
 #invoiceCapture {
