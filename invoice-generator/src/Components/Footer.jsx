@@ -156,7 +156,7 @@ const Footer = () => {
           </Col>
           <Col md={4} className="text-md-end mt-2 mt-md-0">
             <Button
-              variant="outline-primary"
+              variant="white"
               size="sm"
               onClick={scrollToTop}
               className="px-2 py-1"
